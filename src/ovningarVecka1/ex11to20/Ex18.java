@@ -5,7 +5,7 @@ tilldela variabel A värdet 2 om X är större än 5 + Y, annars tilldela A vär
 variabeln A.
  */
 
-public class EX18 {
+public class Ex18 {
     static void main(String[] args) {
         int x = 33;
         int y = 5;
