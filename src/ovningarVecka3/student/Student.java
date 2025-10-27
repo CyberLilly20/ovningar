@@ -1,4 +1,4 @@
-package ovningarVecka3;
+package ovningarVecka3.student;
 /*
 Skapa en klass Student:
 Konstruktorn ska ta in namn och årskurs.

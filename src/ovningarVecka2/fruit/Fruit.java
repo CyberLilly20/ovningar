@@ -1,4 +1,4 @@
-package ovningarVecka2;
+package ovningarVecka2.fruit;
 
 public class Fruit {
     private String color;

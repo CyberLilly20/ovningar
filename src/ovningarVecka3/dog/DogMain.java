@@ -1,4 +1,4 @@
-package ovningarVecka3;
+package ovningarVecka3.dog;
 
 public class DogMain {
     static void main(String[] args) {

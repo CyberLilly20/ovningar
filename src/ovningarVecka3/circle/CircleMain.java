@@ -1,4 +1,4 @@
-package ovningarVecka3;
+package ovningarVecka3.circle;
 
 public class CircleMain {
     static void main(String[] args) {

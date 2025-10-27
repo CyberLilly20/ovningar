@@ -1,4 +1,4 @@
-package ovningarVecka3;
+package ovningarVecka3.circle;
 /*
 Skapa en klass Circle. Konstruktorn ska ta in radien som ett attribut
 Skapa en metod calculateArea som returnerar cirkelns area.

@@ -1,4 +1,4 @@
-package ovningarVecka3;
+package ovningarVecka3.dog;
 /*
 Skapa en klass Dog:
 Konstruktorn ska ta in namnet och rasen på hunden.

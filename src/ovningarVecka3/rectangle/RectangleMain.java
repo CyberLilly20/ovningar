@@ -1,4 +1,4 @@
-package ovningarVecka3;
+package ovningarVecka3.rectangle;
 
 public class RectangleMain {
     static void main(String[] args) {

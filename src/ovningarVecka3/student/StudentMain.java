@@ -1,4 +1,4 @@
-package ovningarVecka3;
+package ovningarVecka3.student;
 
 public class StudentMain {
     static void main(String[] args) {

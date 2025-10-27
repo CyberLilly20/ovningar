@@ -1,4 +1,4 @@
-package ovningarVecka1;
+package ovningarVecka1.ex31to40;
 
 public class Uppgift35 {
     /*
