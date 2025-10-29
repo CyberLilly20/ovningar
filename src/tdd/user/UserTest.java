@@ -58,5 +58,16 @@ public class UserTest {
         myUser.setPassword("01234567890123456789");
         assertEquals("01234567890123456789", myUser.getPassword());
     }
+    /* @Test
+    void testDefaultTypeOfUser() {
+        User myUser = new User("Liljana", "password123");
+        assertEquals("normal", myUser.getTypeOfUser());
+    }
+    @Test
+    void testChangeTypeOfUser() {
+        User myUser = new User("Liljana", "password123");
+        myUser.setTypeOfUser("admin");
+        assertEquals("admin", myUser.getTypeOfUser());
+    }*/
 
 }

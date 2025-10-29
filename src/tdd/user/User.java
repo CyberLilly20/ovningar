@@ -3,6 +3,8 @@ package tdd.user;
 
 public class User {
     String userName, password;
+    String typeOfUser;
+
 
     public User(String userName, String password) {
         this.userName = userName;
